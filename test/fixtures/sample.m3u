@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV1.cn" tvg-name="CCTV-1 综合" tvg-logo="https://example.com/logos/cctv1.png" group-title="央视",CCTV-1 综合
+http://example.com/live/cctv1.m3u8
+#EXTINF:-1 tvg-id="CCTV4K.cn" tvg-name="CCTV4K" tvg-logo="https://example.com/logos/cctv4k.png" group-title="4K",CCTV4K (2160p)
+http://example.com/live/cctv4k.m3u8
+#EXTINF:-1 tvg-id="TV1.my" tvg-name="RTM TV1" tvg-logo="https://example.com/logos/tv1.png" group-title="Malaysia",RTM TV1 (1080p)
+http://example.com/live/rtm_tv1_a.m3u8
+#EXTINF:-1 tvg-id="TV2.my" tvg-name="RTM TV2" tvg-logo="https://example.com/logos/tv2.png" group-title="Malaysia",RTM TV2 [Geo-blocked]
+http://example.com/live/rtm_tv2.m3u8
+#EXTINF:-1 tvg-id="8TV.my" tvg-name="8TV" tvg-logo="https://example.com/logos/8tv.png" group-title="Mixed",八度空间 8TV
+http://example.com/live/8tv.m3u8
+#EXTINF:-1 tvg-id="Awani.my" tvg-name="Astro Awani" tvg-logo="https://example.com/logos/awani.png" group-title="News",Astro Awani
+http://example.com/live/astro_awani.m3u8
+#EXTINF:-1 tvg-id="CNA.sg" tvg-name="CNA" tvg-logo="https://example.com/logos/cna.png" group-title="News",CNA Singapore
+http://example.com/live/cna.m3u8
+#EXTINF:-1 tvg-id="RTHK31.hk" tvg-name="RTHK 31" tvg-logo="https://example.com/logos/rthk31.png" group-title="港台",RTHK 31
+http://example.com/live/rthk31.m3u8
+#EXTINF:-1 tvg-id="PTS.tw" tvg-name="公视" tvg-logo="https://example.com/logos/pts.png" group-title="Taiwan",公视台语
+http://example.com/live/pts_tw.m3u8
+#EXTINF:-1 tvg-id="Hunan.cn" tvg-name="湖南卫视" tvg-logo="https://example.com/logos/hunan.png" group-title="卫视",湖南卫视
+http://example.com/live/hunan.m3u8
+#EXTINF:-1 tvg-id="IPv6Only.cn" tvg-name="IPv6 Test" group-title="央视",CCTV1 IPv6
+http://[2409:8087:1a01:df::4077]/PLTV/88888888/224/3221226000/index.m3u8
+#EXTINF:-1 tvg-id="RtmpBad.cn" tvg-name="RTMP Test" group-title="Sports",RTMP Channel
+rtmp://example.com/live/bad
+#EXTINF:-1 tvg-id="Sports.int" tvg-name="Sample Sport" group-title="Sports",Sample Sport TV
+http://example.com/live/sport1.m3u8

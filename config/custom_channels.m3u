@@ -1,0 +1,11 @@
+#EXTM3U
+# Custom M3U channels (optional)
+# Add your own direct, PUBLIC stream URLs below using standard #EXTINF format.
+#
+# WARNING: If your GitHub repository is PUBLIC, NEVER paste personal auth/token
+# URLs or IP-locked subscription links into this file! They will be exposed to
+# everyone on the internet and may get your account/IP permanently banned.
+#
+# Example:
+# #EXTINF:-1 tvg-id="ExampleChannel" tvg-name="Example Channel" tvg-logo="https://example.com/logo.png" group-title="Custom",Example Channel
+# https://example.com/live/stream.m3u8

@@ -1,0 +1,425 @@
+{
+  "sources": [
+    {
+      "id": "iptv-org-my",
+      "name": "iptv-org Malaysia",
+      "url": "https://iptv-org.github.io/iptv/countries/my.m3u",
+      "defaultGroup": "Malaysia",
+      "priority": 1,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "epg-pw-my",
+      "name": "EPG.PW Malaysia",
+      "url": "https://epg.pw/test_channels_malaysia.m3u",
+      "defaultGroup": "Malaysia",
+      "priority": 1,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-sg",
+      "name": "iptv-org Singapore",
+      "url": "https://iptv-org.github.io/iptv/countries/sg.m3u",
+      "defaultGroup": "Singapore",
+      "priority": 2,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "epg-pw-sg",
+      "name": "EPG.PW Singapore",
+      "url": "https://epg.pw/test_channels_singapore.m3u",
+      "defaultGroup": "Singapore",
+      "priority": 2,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-hk",
+      "name": "iptv-org Hong Kong",
+      "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
+      "defaultGroup": "Hong Kong & Macau",
+      "priority": 3,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-mo",
+      "name": "iptv-org Macau",
+      "url": "https://iptv-org.github.io/iptv/countries/mo.m3u",
+      "defaultGroup": "Hong Kong & Macau",
+      "priority": 3,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "epg-pw-hk",
+      "name": "EPG.PW Hong Kong",
+      "url": "https://epg.pw/test_channels_hong_kong.m3u",
+      "defaultGroup": "Hong Kong & Macau",
+      "priority": 3,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "epg-pw-mo",
+      "name": "EPG.PW Macau",
+      "url": "https://epg.pw/test_channels_macau.m3u",
+      "defaultGroup": "Hong Kong & Macau",
+      "priority": 3,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-tw",
+      "name": "iptv-org Taiwan",
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
+      "defaultGroup": "Taiwan",
+      "priority": 4,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "epg-pw-tw",
+      "name": "EPG.PW Taiwan",
+      "url": "https://epg.pw/test_channels_taiwan.m3u",
+      "defaultGroup": "Taiwan",
+      "priority": 4,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "zbds-ipv4-m3u",
+      "name": "ZBDS IPTV4 (M3U)",
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "guovin-ipv4",
+      "name": "Guovin iptv-api IPv4",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "suxuang-ipv4",
+      "name": "suxuang myIPTV IPv4",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "burningc4-ipv4",
+      "name": "BurningC4 Chinese-IPTV IPv4",
+      "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "vamoschuck-ipv4",
+      "name": "vamoschuck TV (M3U)",
+      "url": "https://raw.githubusercontent.com/vamoschuck/TV/main/M3U",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "migu-video",
+      "name": "Migu Video IPTV",
+      "url": "https://develop202.github.io/migu_video/interface.txt",
+      "defaultGroup": "China 4K & CCTV",
+      "priority": 5,
+      "enabled": true,
+      "format": "txt"
+    },
+    {
+      "id": "iyouhun",
+      "name": "iyouhun Live",
+      "url": "https://www.iyouhun.com/tv/zb",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "freetv-us",
+      "name": "FreeTV Live",
+      "url": "https://freetv.us.ci/live.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "epg-pw-cn",
+      "name": "EPG.PW China",
+      "url": "https://epg.pw/test_channels.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-cn",
+      "name": "iptv-org China",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 5,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "jacktv",
+      "name": "JackTV (Mixed)",
+      "url": "https://php.946985.filegear-sg.me/jackTV.m3u",
+      "defaultGroup": "International",
+      "priority": 6,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "yang-gather",
+      "name": "YanG-1989 Gather (Mixed)",
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 6,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "bigbiggrandg",
+      "name": "BigBigGrandG Gather (Mixed)",
+      "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 6,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "kimentanm",
+      "name": "Kimentanm APTV (Mixed)",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 6,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "iptv-org-jp",
+      "name": "iptv-org Japan",
+      "url": "https://iptv-org.github.io/iptv/countries/jp.m3u",
+      "defaultGroup": "Japan & Korea",
+      "priority": 7,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-kr",
+      "name": "iptv-org Korea",
+      "url": "https://iptv-org.github.io/iptv/countries/kr.m3u",
+      "defaultGroup": "Japan & Korea",
+      "priority": 7,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "free-tv-global",
+      "name": "Free-TV Global IPTV",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "defaultGroup": "International",
+      "priority": 7,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-sport",
+      "name": "iptv-org Sports",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+      "defaultGroup": "Sports",
+      "priority": 7,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-movies",
+      "name": "iptv-org Movies",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "defaultGroup": "Movies & Drama",
+      "priority": 7,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-news",
+      "name": "iptv-org News",
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+      "defaultGroup": "News",
+      "priority": 8,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-doc",
+      "name": "iptv-org Documentary",
+      "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u",
+      "defaultGroup": "Documentary",
+      "priority": 8,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-kids",
+      "name": "iptv-org Kids",
+      "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
+      "defaultGroup": "Kids & Anime",
+      "priority": 8,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "ottiptv-huya",
+      "name": "Huya Together (虎牙一起看)",
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "defaultGroup": "Livestream",
+      "priority": 9,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "ottiptv-douyu",
+      "name": "Douyu Together (斗鱼一起看)",
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "defaultGroup": "Livestream",
+      "priority": 9,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "ottiptv-yy",
+      "name": "YY Lunbo (YY轮播)",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "defaultGroup": "Livestream",
+      "priority": 9,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "ottiptv-bili",
+      "name": "Bilibili Live (哔哩哔哩直播)",
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
+      "defaultGroup": "Livestream",
+      "priority": 9,
+      "enabled": true,
+      "format": "auto"
+    },
+    {
+      "id": "zbds-ipv4-txt",
+      "name": "ZBDS IPTV4 (TXT - duplicate of M3U)",
+      "url": "https://live.zbds.top/tv/iptv4.txt",
+      "defaultGroup": "China Satellite",
+      "priority": 10,
+      "enabled": false,
+      "format": "txt"
+    },
+    {
+      "id": "guovin-default",
+      "name": "Guovin iptv-api Default (mixed duplicate)",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 10,
+      "enabled": false,
+      "format": "m3u"
+    },
+    {
+      "id": "zbds-ipv6-m3u",
+      "name": "ZBDS IPTV6 (M3U)",
+      "url": "https://live.zbds.top/tv/iptv6.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 11,
+      "enabled": false,
+      "ipv6Only": true,
+      "format": "m3u"
+    },
+    {
+      "id": "zbds-ipv6-txt",
+      "name": "ZBDS IPTV6 (TXT)",
+      "url": "https://live.zbds.top/tv/iptv6.txt",
+      "defaultGroup": "China Satellite",
+      "priority": 11,
+      "enabled": false,
+      "ipv6Only": true,
+      "format": "txt"
+    },
+    {
+      "id": "guovin-ipv6",
+      "name": "Guovin iptv-api IPv6",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 11,
+      "enabled": false,
+      "ipv6Only": true,
+      "format": "m3u"
+    },
+    {
+      "id": "suxuang-ipv6",
+      "name": "suxuang myIPTV IPv6",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 11,
+      "enabled": false,
+      "ipv6Only": true,
+      "format": "m3u"
+    },
+    {
+      "id": "fanmingming-ipv6",
+      "name": "fanmingming Live IPv6",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 11,
+      "enabled": false,
+      "ipv6Only": true,
+      "format": "m3u"
+    },
+    {
+      "id": "fanmingming-ipv6-cn",
+      "name": "fanmingming Live IPv6 (CN mirror)",
+      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 11,
+      "enabled": false,
+      "ipv6Only": true,
+      "format": "m3u"
+    },
+    {
+      "id": "yuechan-ipv6",
+      "name": "YueChan Live IPv6",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "defaultGroup": "China Satellite",
+      "priority": 11,
+      "enabled": false,
+      "ipv6Only": true,
+      "format": "m3u"
+    },
+    {
+      "id": "iptv-org-index",
+      "name": "iptv-org Full Global Index (10k+ channels)",
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "defaultGroup": "International",
+      "priority": 12,
+      "enabled": false,
+      "format": "m3u"
+    }
+  ]
+}

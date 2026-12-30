@@ -1,0 +1,31 @@
+Malaysia,#genre#
+Astro AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod
+Astro AOD,http://cdn9.163189.xyz/smt1.1.php?id=Aodhd
+ASTRO AWANI,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV27.m3u8
+BTL TV (Netherlands),https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+Maah TV,https://hls.maahtv.live/hls/stream.m3u8
+RTM Manduria,https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
+Upin & Ipin Channel,https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
+
+Singapore,#genre#
+AXN Asia,https://live.msnetworks.net/axn/master.m3u8
+Channel 8 (Singapore),https://cdn.qd.je/163189/ch8
+Channel U,https://cdn.qd.je/163189/chu
+Cinemax Asia,https://tinyurl.com/44efw2rx
+Cinemax Asia,https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
+Cinemax Asia Vietnam,http://antm.dynu.net:14285/rtp/232.84.1.20:8094
+CNA,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV52.m3u8
+CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
+CNA (Singapore),https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+CNA International,https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
+CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+Discovery Channel Southeast Asia,http://antm.dynu.net:14285/rtp/232.84.1.47:8262
+HBO Asia,https://tinyurl.com/HBOAsiaSD
+HBO Asia,http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+HBO Asia,https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+KCM,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+meWATCH LIVE 1,https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+ZooMoo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+新加坡国际,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
+新加坡国际,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8

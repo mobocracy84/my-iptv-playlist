@@ -1,0 +1,25 @@
+# OPTIONAL REFERENCE TEMPLATE — NOT USED BY GITHUB ACTIONS
+#
+# Use this file ONLY if you later get an always-on home device (NAS, Raspberry Pi,
+# mini PC, or OpenWrt router) and want to self-host tmxk2020/ysp-live on your LAN.
+#
+# Start with:
+#   docker compose -f docker/docker-compose.ysp-live.yml up -d
+#
+# Then access on your Xiaomi TV Box:
+#   Playlist: http://<SERVER-LAN-IP>:8767/all.m3u
+#   EPG:      http://<SERVER-LAN-IP>:8767/epg.xml
+
+services:
+  ysp-live:
+    image: tmxkweb/ysp-live:latest
+    container_name: ysp-live
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      # Optional overseas extension token (keep private, never commit to a public repo):
+      # YSP_HSJ_TOKEN: "YOUR_TOKEN_HERE"
+      # YSP_TSLIVE_PROXY_TS: "1"
+    volumes:
+      - ./ysp-data:/app/data

@@ -1,0 +1,14 @@
+Malaysia,#genre#
+Bernama TV,http://example.com/live/bernama.m3u8$HD线路
+RTM TV1,http://example.com/live/rtm_tv1_a.m3u8#http://example.com/live/rtm_tv1_b.m3u8$备用
+
+Singapore,#genre#
+Channel 8,http://example.com/live/sg_ch8.m3u8
+
+Hong Kong,#genre#
+HOY 77,http://example.com/live/hoy77.m3u8
+
+央视,#genre#
+CCTV1,http://example.com/live/cctv1_alt.m3u8
+CCTV5+,http://example.com/live/cctv5plus.m3u8
+CCTV5,http://example.com/live/cctv5.m3u8

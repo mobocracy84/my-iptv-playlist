@@ -1,0 +1,9 @@
+# Custom TXT (#genre#) channels (optional)
+# Add your own direct, PUBLIC stream URLs below using TVBox #genre# format.
+#
+# WARNING: If your GitHub repository is PUBLIC, NEVER paste personal auth/token
+# URLs or IP-locked subscription links into this file!
+#
+# Example:
+# Custom,#genre#
+# Example Channel,https://example.com/live/stream.m3u8

@@ -1,0 +1,63 @@
+{
+  "ipv4Only": true,
+  "maxLinksPerChannel": 5,
+  "maxCandidatesPerChannel": 20,
+  "httpConcurrency": 50,
+  "httpTimeoutMs": 6000,
+  "httpMaxCandidates": 4500,
+  "perGroupMaxCandidates": {
+    "Malaysia": 400,
+    "Singapore": 250,
+    "Hong Kong & Macau": 500,
+    "Taiwan": 500,
+    "China 4K & CCTV": 600,
+    "China Satellite": 600,
+    "China Local": 250,
+    "Japan & Korea": 250,
+    "Sports": 300,
+    "Movies & Drama": 300,
+    "News": 200,
+    "Documentary": 150,
+    "Kids & Anime": 150,
+    "Livestream": 200,
+    "Custom": 200,
+    "International": 250
+  },
+  "ffprobeEnabled": true,
+  "ffprobeConcurrency": 12,
+  "ffprobeTimeoutMs": 8000,
+  "ffprobeMaxCandidates": 1200,
+  "sourceFetchTimeoutMs": 15000,
+  "userAgent": "VLC/3.0.20 LibVLC/3.0.20",
+  "epgUrls": [
+    "https://live.fanmingming.com/e.xml",
+    "https://epg.pw/xmltv/epg_MY.xml",
+    "https://epg.pw/xmltv/epg_SG.xml",
+    "https://epg.pw/xmltv/epg_HK.xml",
+    "https://epg.pw/xmltv/epg_TW.xml",
+    "https://epg.pw/xmltv/epg_CN.xml"
+  ],
+  "groupOrder": [
+    "Malaysia",
+    "Singapore",
+    "Hong Kong & Macau",
+    "Taiwan",
+    "China 4K & CCTV",
+    "China Satellite",
+    "China Local",
+    "Japan & Korea",
+    "Sports",
+    "Movies & Drama",
+    "News",
+    "Documentary",
+    "Kids & Anime",
+    "Livestream",
+    "Custom",
+    "International"
+  ],
+  "malaysiaSubsetGroups": [
+    "Malaysia",
+    "Singapore"
+  ],
+  "blockedHostPatterns": []
+}
