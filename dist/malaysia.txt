@@ -1,25 +1,33 @@
 Malaysia,#genre#
+Astro AEC,https://cdn3.indevs.in/stream/live/aec/
+Astro AOD,https://cdn3.indevs.in/stream/live/aod/
 Astro AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod
 Astro AOD,http://cdn9.163189.xyz/smt1.1.php?id=Aodhd
 ASTRO AWANI,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV27.m3u8
-BTL TV (Netherlands),https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
+Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
+Inside Outside,https://52405cd167dc41c68edcaa842b916ccd.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-au_InsideOutside/playlist.m3u8
+Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 Maah TV,https://hls.maahtv.live/hls/stream.m3u8
-RTM Manduria,https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
+Pet Club TV,https://petclub-samsungaus.amagi.tv/playlist1080p.m3u8
+TV Brics,https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
 Upin & Ipin Channel,https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
+WildEarth,https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+WION,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 
 Singapore,#genre#
 AXN Asia,https://live.msnetworks.net/axn/master.m3u8
-Channel 8 (Singapore),https://cdn.qd.je/163189/ch8
-Channel U,https://cdn.qd.je/163189/chu
+CH8,https://cdn.qd.je/163189/ch8
+CHU,https://cdn.qd.je/163189/chu
 Cinemax Asia,https://tinyurl.com/44efw2rx
 Cinemax Asia,https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 Cinemax Asia Vietnam,http://antm.dynu.net:14285/rtp/232.84.1.20:8094
-CNA,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV52.m3u8
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
-CNA (Singapore),https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+CNA,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV52.m3u8
 CNA International,https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+CNA Singapore,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 Discovery Channel Southeast Asia,http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 HBO Asia,https://tinyurl.com/HBOAsiaSD
 HBO Asia,http://antm.dynu.net:14285/rtp/232.84.1.19:8088

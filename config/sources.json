@@ -1,6 +1,42 @@
 {
   "sources": [
     {
+      "id": "akiralereal-web",
+      "name": "akiralereal from-the-web",
+      "url": "https://raw.githubusercontent.com/akiralereal/iptv/main/from-the-web/from-the-web.m3u",
+      "defaultGroup": "Malaysia",
+      "priority": 1,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "freemedia-my",
+      "name": "FreemediaMY FreewatchMY",
+      "url": "https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/FreewatchMY",
+      "defaultGroup": "Malaysia",
+      "priority": 1,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "weareblahs-freeview",
+      "name": "weareblahs Freeview MY",
+      "url": "https://raw.githubusercontent.com/weareblahs/freeview/main/mytv_broadcasting.m3u8",
+      "defaultGroup": "Malaysia",
+      "priority": 1,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
+      "id": "siaran-my",
+      "name": "aliahk2024 siaranMy",
+      "url": "https://raw.githubusercontent.com/aliahk2024/siaranMy/main/myIPtv.m3u8",
+      "defaultGroup": "Malaysia",
+      "priority": 1,
+      "enabled": true,
+      "format": "m3u"
+    },
+    {
       "id": "iptv-org-my",
       "name": "iptv-org Malaysia",
       "url": "https://iptv-org.github.io/iptv/countries/my.m3u",

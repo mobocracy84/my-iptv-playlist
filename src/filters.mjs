@@ -106,6 +106,11 @@ export function filterAndDeduplicate(entries, settings = {}) {
   };
 
   for (const entry of entries) {
+    if (/\bradio\b/i.test(entry.rawGroup || "")) {
+      stats.invalidUrl++;
+      continue;
+    }
+
     const check = isValidStreamUrl(entry.url, settings, compiledBlocked);
     if (!check.valid) {
       if (check.reason === "ipv6_dropped") {

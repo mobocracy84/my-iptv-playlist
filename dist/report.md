@@ -1,6 +1,6 @@
 # IPTV Playlist Build Report
 
-- **Last Updated (UTC):** 2026-12-30T17:23:04.366Z
+- **Last Updated (UTC):** 2026-12-30T17:58:11.708Z
 - **IPv4-Only Filtering:** Enabled
 - **Max Links per Channel:** 5
 - **ffprobe Available:** No (used HTTP/HLS manifest checks)
@@ -10,51 +10,55 @@
 
 | Metric | Count |
 | :--- | ---: |
-| Total fetched entries | 22540 |
+| Total fetched entries | 22781 |
 | Dropped (IPv6) | 295 |
-| Dropped (invalid/non-HTTP) | 122 |
-| Dropped (duplicate URL) | 1896 |
-| Unique IPv4 candidates | 20227 |
-| Checked (HTTP/HLS) | 3747 |
-| Alive | 1453 |
-| Dead / timed out | 2294 |
+| Dropped (invalid/non-HTTP) | 183 |
+| Dropped (duplicate URL) | 1924 |
+| Unique IPv4 candidates | 20379 |
+| Checked (HTTP/HLS) | 3853 |
+| Alive | 1380 |
+| Dead / timed out | 2473 |
 | ffprobe inspected | 0 |
-| **Final unique channels** | **1038** |
-| **Final stream links** | **1416** |
+| **Final unique channels** | **952** |
+| **Final stream links** | **1340** |
 
 ## Picture Quality Breakdown (Final Links)
 
 | Tier | Links |
 | :--- | ---: |
 | 4K (>=2160p) | 2 |
-| 1080p (>=1080p) | 99 |
-| 720p (>=720p) | 44 |
-| SD (<720p) | 101 |
-| Unknown (direct/media HLS) | 1170 |
+| 1080p (>=1080p) | 136 |
+| 720p (>=720p) | 57 |
+| SD (<720p) | 82 |
+| Unknown (direct/media HLS) | 1063 |
 
 ## Channels by Group
 
 | Group | Channels | Stream Links |
 | :--- | ---: | ---: |
-| Malaysia | 6 | 7 |
+| Malaysia | 13 | 15 |
 | Singapore | 15 | 21 |
-| Hong Kong & Macau | 54 | 90 |
-| Taiwan | 92 | 123 |
-| China 4K & CCTV | 56 | 152 |
-| China Satellite | 176 | 296 |
-| Japan & Korea | 176 | 177 |
-| Sports | 33 | 53 |
-| Movies & Drama | 161 | 173 |
-| News | 70 | 94 |
-| Documentary | 41 | 54 |
-| Kids & Anime | 14 | 29 |
-| Livestream | 71 | 74 |
-| International | 73 | 73 |
+| Hong Kong & Macau | 60 | 101 |
+| Taiwan | 102 | 133 |
+| China 4K & CCTV | 55 | 154 |
+| China Satellite | 192 | 314 |
+| Japan & Korea | 23 | 24 |
+| Sports | 32 | 53 |
+| Movies & Drama | 150 | 161 |
+| News | 77 | 101 |
+| Documentary | 42 | 55 |
+| Kids & Anime | 15 | 28 |
+| Livestream | 63 | 67 |
+| International | 113 | 113 |
 
 ## Source Fetch Health
 
 | Source | Status | Entries | Note |
 | :--- | :---: | ---: | :--- |
+| akiralereal from-the-web | OK | 80 |  |
+| FreemediaMY FreewatchMY | OK | 91 |  |
+| weareblahs Freeview MY | OK | 39 |  |
+| aliahk2024 siaranMy | OK | 31 |  |
 | iptv-org Malaysia | OK | 6 |  |
 | EPG.PW Malaysia | OK | 15 |  |
 | iptv-org Singapore | OK | 11 |  |

@@ -62,18 +62,19 @@ export function classifyGroup(entry) {
   // Malaysia detection (strict against foreign country codes & names)
   const isForeignForMalaysia =
     (tvgCountry && tvgCountry !== "my") ||
-    /netherlands|india|bangla|bharatvarsh|gujarati|kannada|marathi|telugu|telemaremma|iran|irib|ukraine|kurdish/.test(
+    /netherlands|manduria|india|bangla|bharatvarsh|gujarati|kannada|marathi|telugu|telemaremma|iran|irib|ukraine|kurdish/.test(
       name
     );
   if (!isForeignForMalaysia) {
     const isMalaysiaUnambiguous =
       tvgCountry === "my" ||
-      /malaysia|马来|大马(?:电视|频道|台)|\bastro(?!nomy)|八度空间|\b8tv\b|bernama|didiktv|alhijrah|awesome\s*tv|suara\s*malaysia|sukan\s*rtm|\bntv7\b|\brtm\s*(?:tv)?[12]?\b|\btv\s*okey\b/.test(
+      /malaysia|马来|大马(?:电视|频道|台)|\bastro(?!nomy)|八度空间|\b8tv\b|bernama|didiktv|alhijrah|awesome\s*tv|suara\s*malaysia|sukan\s*rtm|berita\s*rtm|tvikim|tvsplus|myfreeview|siaranmy|dewan\s*rakyat|dewan\s*negara|\bntv7\b|\brtm\s*(?:tv)?[126]?\b|\btv\s*okey\b/.test(
         combined
       );
     const isMalaysiaContextual =
-      /\btv[1239]\b|\btvs\b|\bokey\b/.test(name) &&
-      (defaultGroup === "Malaysia" || /malaysia|马来|大马|\brtm\b|\bastro/.test(rawGroup));
+      /\btv\s*[12369]\b|\btvs\b|\bokey\b/.test(name) &&
+      (defaultGroup === "Malaysia" ||
+        /malaysia|马来|大马|\brtm\b|\bastro|myfreeview|siaranmy/.test(rawGroup));
     if (isMalaysiaUnambiguous || isMalaysiaContextual) {
       return "Malaysia";
     }
@@ -193,6 +194,10 @@ export function classifyGroup(entry) {
     )
   ) {
     return "Documentary";
+  }
+
+  if (defaultGroup === "Malaysia" && isForeignForMalaysia) {
+    return "International";
   }
 
   return defaultGroup;

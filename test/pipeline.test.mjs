@@ -54,6 +54,10 @@ describe("parsers", () => {
     assert.equal(entries[0].rawGroup, "MY, News");
     assert.equal(entries[0].name, "RTM TV1");
     assert.equal(entries[0].url, "http://example.com/tv1.m3u8");
+
+    const tvgGroupRaw = '#EXTM3U\n#EXTINF:-1 tvg-group="siaranMy" tvg-id="TV1.my",TV1\nhttp://example.com/tv1.m3u8\n';
+    const tvgGroupEntries = parseM3U(tvgGroupRaw, { sourceId: "siaran-my", sourcePriority: 1 });
+    assert.equal(tvgGroupEntries[0].rawGroup, "siaranMy");
   });
 
   it("parses #genre# TXT with multi-URL # split and strips $label suffix", () => {
@@ -136,6 +140,14 @@ describe("filters", () => {
           sourcePriority: 5,
           defaultGroup: "China Satellite",
         },
+        {
+          name: "Hot FM",
+          url: "http://example.com/hotfm.m3u8",
+          rawGroup: "myFreeview: Radio",
+          sourceId: "weareblahs-freeview",
+          sourcePriority: 1,
+          defaultGroup: "Malaysia",
+        },
       ],
       { ipv4Only: true }
     );
@@ -145,7 +157,7 @@ describe("filters", () => {
     assert.equal(entries[0].tvgId, "Awani.my");
     assert.equal(entries[0].tvgLogo, "https://example.com/awani.png");
     assert.equal(stats.ipv6Dropped, 1);
-    assert.equal(stats.invalidUrl, 1);
+    assert.equal(stats.invalidUrl, 2);
     assert.equal(stats.duplicateUrl, 1);
   });
 });
@@ -207,7 +219,11 @@ describe("classification & ranking", () => {
       "Malaysia"
     );
     assert.notEqual(
-      classifyGroup({ name: "BTL TV (Netherlands)", tvgId: "BTLTV.nl@SD", rawGroup: "General", defaultGroup: "International" }),
+      classifyGroup({ name: "BTL TV (Netherlands)", tvgId: "BTLTV.nl@SD", rawGroup: "General", defaultGroup: "Malaysia" }),
+      "Malaysia"
+    );
+    assert.notEqual(
+      classifyGroup({ name: "RTM Manduria", rawGroup: "Malaysia", defaultGroup: "Malaysia" }),
       "Malaysia"
     );
     assert.equal(
@@ -373,6 +389,13 @@ describe("end-to-end CLI and repo configuration", () => {
 
     const sportSource = sourcesJson.sources.find((s) => s.id === "iptv-org-sport");
     assert.equal(sportSource?.url, "https://iptv-org.github.io/iptv/categories/sports.m3u");
+
+    for (const id of ["akiralereal-web", "freemedia-my", "weareblahs-freeview", "siaran-my"]) {
+      assert.ok(
+        sourcesJson.sources.some((s) => s.id === id && s.enabled === true),
+        `Expected enabled Malaysia source: ${id}`
+      );
+    }
 
     const workflow = await readFile(
       path.join(ROOT_DIR, ".github", "workflows", "update-playlist.yml"),

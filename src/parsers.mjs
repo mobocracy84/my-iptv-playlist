@@ -58,7 +58,7 @@ function parseExtInfLine(line) {
     tvgId: attrs["tvg-id"] || "",
     tvgName: attrs["tvg-name"] || "",
     tvgLogo: attrs["tvg-logo"] || "",
-    rawGroup: attrs["group-title"] || "",
+    rawGroup: attrs["group-title"] || attrs["tvg-group"] || "",
     name: namePart.trim() || attrs["tvg-name"] || attrs["tvg-id"] || "",
   };
 }
