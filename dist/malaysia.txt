@@ -1,11 +1,6 @@
 Malaysia,#genre#
-Astro AEC,https://cdn3.indevs.in/stream/live/aec/
-Astro AOD,https://cdn3.indevs.in/stream/live/aod/
-Astro AOD,http://php.jdshipin.com/TVOD/iptv.php?id=aod
-Astro AOD,http://cdn9.163189.xyz/smt1.1.php?id=Aodhd
+ASTRO AOD,http://cdn9.163189.xyz/smt1.1.php?id=Aodhd
 ASTRO AWANI,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV27.m3u8
-Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
-Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
 Inside Outside,https://52405cd167dc41c68edcaa842b916ccd.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-au_InsideOutside/playlist.m3u8
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 Maah TV,https://hls.maahtv.live/hls/stream.m3u8
@@ -19,17 +14,18 @@ Singapore,#genre#
 AXN Asia,https://live.msnetworks.net/axn/master.m3u8
 CH8,https://cdn.qd.je/163189/ch8
 CHU,https://cdn.qd.je/163189/chu
-Cinemax Asia,https://tinyurl.com/44efw2rx
 Cinemax Asia,https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
+Cinemax Asia,https://tinyurl.com/44efw2rx
 CNA,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 CNA,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV52.m3u8
 CNA International,https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 CNA Singapore,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-HBO Asia,https://tinyurl.com/HBOAsiaSD
+Discovery Channel Southeast Asia,http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 HBO Asia,http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 HBO Asia,https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+HBO Asia,https://tinyurl.com/HBOAsiaSD
 KCM,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 meWATCH LIVE 1,https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
 ZooMoo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
