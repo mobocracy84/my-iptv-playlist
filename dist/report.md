@@ -1,6 +1,6 @@
 # IPTV Playlist Build Report
 
-- **Last Updated (UTC):** 2027-01-01T07:05:17.760Z
+- **Last Updated (UTC):** 2027-01-01T12:50:47.618Z
 - **IPv4-Only Filtering:** Enabled
 - **Max Links per Channel:** 5
 - **ffprobe Available:** Yes
@@ -10,46 +10,45 @@
 
 | Metric | Count |
 | :--- | ---: |
-| Total fetched entries | 22351 |
+| Total fetched entries | 22344 |
 | Dropped (IPv6) | 295 |
 | Dropped (invalid/non-HTTP) | 182 |
-| Dropped (duplicate URL) | 1980 |
-| Unique IPv4 candidates | 19894 |
+| Dropped (duplicate URL) | 1982 |
+| Unique IPv4 candidates | 19885 |
 | Checked (HTTP/HLS) | 3853 |
-| Alive | 752 |
-| Dead / timed out | 3101 |
-| ffprobe inspected | 657 |
-| **Final unique channels** | **436** |
-| **Final stream links** | **729** |
+| Alive | 635 |
+| Dead / timed out | 3218 |
+| ffprobe inspected | 572 |
+| **Final unique channels** | **325** |
+| **Final stream links** | **611** |
 
 ## Picture Quality Breakdown (Final Links)
 
 | Tier | Links |
 | :--- | ---: |
-| 4K (>=2160p) | 5 |
-| 1080p (>=1080p) | 248 |
-| 720p (>=720p) | 323 |
-| SD (<720p) | 24 |
-| Unknown (direct/media HLS) | 129 |
+| 4K (>=2160p) | 6 |
+| 1080p (>=1080p) | 315 |
+| 720p (>=720p) | 148 |
+| SD (<720p) | 30 |
+| Unknown (direct/media HLS) | 112 |
 
 ## Channels by Group
 
 | Group | Channels | Stream Links |
 | :--- | ---: | ---: |
-| Malaysia | 11 | 13 |
-| Singapore | 14 | 19 |
-| Hong Kong & Macau | 56 | 96 |
-| Taiwan | 102 | 129 |
-| China 4K & CCTV | 45 | 121 |
-| China Satellite | 45 | 132 |
-| Japan & Korea | 5 | 5 |
-| Sports | 13 | 33 |
-| Movies & Drama | 19 | 29 |
-| News | 17 | 21 |
+| Malaysia | 14 | 16 |
+| Singapore | 16 | 22 |
+| Hong Kong & Macau | 55 | 97 |
+| Taiwan | 102 | 126 |
+| China 4K & CCTV | 54 | 137 |
+| China Satellite | 43 | 125 |
+| Japan & Korea | 4 | 4 |
+| Sports | 13 | 30 |
+| Movies & Drama | 10 | 20 |
+| News | 5 | 9 |
 | Documentary | 3 | 11 |
-| Kids & Anime | 14 | 27 |
-| Livestream | 61 | 62 |
-| International | 31 | 31 |
+| Kids & Anime | 5 | 13 |
+| International | 1 | 1 |
 
 ## Source Fetch Health
 
@@ -69,15 +68,15 @@
 | EPG.PW Macau | OK | 19 |  |
 | iptv-org Taiwan | OK | 37 |  |
 | EPG.PW Taiwan | OK | 36 |  |
-| ZBDS IPTV4 (M3U) | OK | 296 |  |
+| ZBDS IPTV4 (M3U) | OK | 300 |  |
 | Guovin iptv-api IPv4 | OK | 473 |  |
 | suxuang myIPTV IPv4 | OK | 1226 |  |
 | BurningC4 Chinese-IPTV IPv4 | OK | 58 |  |
 | vamoschuck TV (M3U) | OK | 790 |  |
 | Migu Video IPTV | OK | 0 |  |
 | iyouhun Live | OK | 7505 |  |
-| FreeTV Live | OK | 231 |  |
-| EPG.PW China | OK | 931 |  |
+| FreeTV Live | OK | 233 |  |
+| EPG.PW China | OK | 918 |  |
 | iptv-org China | OK | 167 |  |
 | JackTV (Mixed) | FAILED | 0 | HTTP 403 |
 | YanG-1989 Gather (Mixed) | OK | 123 |  |
@@ -86,8 +85,8 @@
 | iptv-org Japan | OK | 16 |  |
 | iptv-org Korea | OK | 72 |  |
 | Free-TV Global IPTV | OK | 2202 |  |
-| iptv-org Sports | OK | 463 |  |
-| iptv-org Movies | OK | 733 |  |
+| iptv-org Sports | OK | 462 |  |
+| iptv-org Movies | OK | 734 |  |
 | iptv-org News | OK | 1075 |  |
 | iptv-org Documentary | OK | 237 |  |
 | iptv-org Kids | OK | 432 |  |
