@@ -30,8 +30,8 @@ CNA International,https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 CNA Originals,https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 CNA Singapore,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 Discovery Channel Southeast Asia,http://antm.dynu.net:14285/rtp/232.84.1.47:8262
-HBO Asia,http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 HBO Asia,https://tinyurl.com/HBOAsiaSD
+HBO Asia,http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 HBO Asia,https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
 KCM,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 meWATCH LIVE 1,https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
